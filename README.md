@@ -289,10 +289,10 @@ The following records require business validation:
 ## 📸 Before & After
 
 ### Before
-![Before Dataset](images/before.png)
+![Before Dataset](images/Before.png)
 
 ### After
-![After Dataset](images/after.png)
+![After Dataset](images/After.png)
 
 ---
 
